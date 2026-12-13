@@ -32,46 +32,36 @@ around your work. Inside the app, she is simply **Athena**.
 
 *Marco Palaferri, founder · [www.palaferri.com](https://www.palaferri.com/)*
 
-## New in 1.2.0: Athena gets to know your whole archive
+## New in 1.3.0: Athena works with a team, and draws on your own machine
 
-This release is about the things you already have: years of files, folders
-nobody has opened in a while, and the research you never had time for.
+This release is about doing more at once, and keeping more of it at home.
 
-- **Your Google Drive, finally in order.** Connect Drive and Athena reads it
-  into your Library, photos and ZIP archives included. Ask *"what's in my
-  Drive?"* and get a real answer. When you are ready, she proposes a new
-  structure built around what you actually do, shows you *before* and
-  *after* side by side, and moves the files only when you say so. Every move
-  can be undone, and nothing is ever deleted.
-- **Deep research, built in.** Ask a hard question and choose
-  **DeepAthenaLux**, up to 30 sources in a quarter of an hour, or
-  **UltraAthenaLux**, up to 60 with the strictest checks. Athena clarifies what you need, plans the sub-questions,
-  searches in rounds, takes notes that separate what is confirmed from what is
-  only inferred, then looks for evidence against her own conclusions before
-  writing the report in the canvas.
-- **A Library that scales with you.** Thousands of documents open at once.
-  Collections can now go three levels deep, *Home › Rome House › Contracts*,
-  and Athena counts, filters and lists your documents by year, type, person
-  or company.
-- **A memory you can trust.** Athena keeps dates, people and projects with
-  every fact she remembers. When she tidies her memory, she keeps the earlier
-  version instead of quietly throwing it away, and **Undo** brings it back.
-- **More of your work in the chat.** Drop in spreadsheets (Excel, ODS, CSV)
-  or any technical file: code, configurations, logs, web pages, HAR traces.
-  Athena reads them like a colleague would.
-- **A voice that sounds right.** Ask by voice and she answers the way people
-  talk, briefly; type and she writes as much as the answer needs. Aloud she
-  skips web addresses and bracketed notes, and in Italian she reads words that
-  are spelt the same but said differently with the right stress, choosing
-  from the meaning of the sentence.
-- **Your videos, anywhere.** Away from home, Athena streams a light copy of
-  your videos so a preview loads in seconds on a phone connection, while the
-  original stays one tap away.
-- **Smoother every day.** Long conversations scroll smoothly on iPhone, Mac
-  and Android tablets, new chats start faster with Athena-Engine, and the
-  Craft apps are found by themselves after installation.
+- **A team for the bigger jobs.** Ask for a team right from the chat. Athena
+  sets up a board with one agent per task, shows who is waiting for whom, and
+  an orchestrator brings the results together when everyone is done. The team
+  keeps its own memory between runs, and the web pages it builds open in the
+  canvas's new **Site** view.
+- **Images made at home.** With Athena-Engine 1.2.0, the pictures Athena
+  creates come from the engine on your own hardware (LTX 2.5), in the
+  engine's styles. She chooses where to make each image from its subject and
+  reads her image guide before every request, historical scenes included.
+  Each image stays under the message that asked for it.
+- **Faster, lighter chats.** Athena loads her tools when she needs them, so a
+  new chat opens with about 9,600 tokens of instructions instead of 24,800.
+  Long chats open on their last 40 messages, videos show a cover until you
+  play them, and pages are lighter on Safari.
+- **She listens first.** On personal topics Athena tries to understand what
+  you are looking for before she advises, asks what you have already thought
+  about, and follows a short ethical code.
+- **Your files, where they belong.** Athena saves real mail attachments into
+  your working folder and uploads files to Google Drive. Chat search looks at
+  titles too, and deep research and **Verify** search with Bing in the
+  browser when there is no SearXNG.
+- **Steadier under load.** A request the engine turns away is sent again, and
+  Athena tells you when the engine is back. Long conversations are summarised
+  at a question, never in the middle of an instruction.
 
-Updating from 1.1.0 is a matter of replacing the folder: your conversations,
+Updating from 1.2.0 is a matter of replacing the folder: your conversations,
 Library and settings are kept, and Athena backs up her archive before
 upgrading it.
 
