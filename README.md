@@ -41,7 +41,7 @@ This release is about doing more at once, and keeping more of it at home.
   an orchestrator brings the results together when everyone is done. The team
   keeps its own memory between runs, and the web pages it builds open in the
   canvas's new **Site** view.
-- **Images made at home.** With Athena-Engine 1.2.0, the pictures Athena
+- **Images made at home.** With Athena-Engine 1.3.0, the pictures Athena
   creates come from the engine on your own hardware (LTX 2.5), in the
   engine's styles. She chooses where to make each image from its subject and
   reads her image guide before every request, historical scenes included.
